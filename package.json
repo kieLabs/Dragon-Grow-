@@ -1,0 +1,7 @@
+{
+  "name": "gamerkie-dragon-grow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DRAGON GROW offline survival browser game",
+  "scripts": { "test": "node --test tests/*.test.cjs" }
+}
